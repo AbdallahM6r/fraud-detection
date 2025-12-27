@@ -1,0 +1,174 @@
+Text file: slide_state.json
+Latest content with line numbers:
+1	{
+2	  "project_info": {
+3	    "title": "Title Slide",
+4	    "created": 1761151864.5778677,
+5	    "last_updated": 1761152107.2569764,
+6	    "total_slides": 20
+7	  },
+8	  "slides": {
+9	    "title_slide": "edited",
+10	    "cybersecurity_challenge": "edited",
+11	    "cybersecurity_challenge_cont": "edited",
+12	    "project_objectives": "edited",
+13	    "system_architecture": "edited",
+14	    "data_preprocessing": "edited",
+15	    "cnn_architecture": "edited",
+16	    "lstm_architecture": "edited",
+17	    "hybrid_architecture": "edited",
+18	    "results_nslkdd": "edited",
+19	    "results_cicids": "edited",
+20	    "attack_detection": "edited",
+21	    "model_comparison": "edited",
+22	    "traditional_comparison": "edited",
+23	    "contributions": "edited",
+24	    "contributions_cont": "edited",
+25	    "future_work": "edited",
+26	    "conclusion": "edited",
+27	    "conclusion_cont": "edited",
+28	    "questions": "edited"
+29	  },
+30	  "outline": [
+31	    {
+32	      "id": "title_slide",
+33	      "title": "Title Slide",
+34	      "summary": "Main title slide with project name, subtitle, author, and date.",
+35	      "image_plan": "",
+36	      "slide_template_key": ""
+37	    },
+38	    {
+39	      "id": "cybersecurity_challenge",
+40	      "title": "The Growing Cybersecurity Challenge",
+41	      "summary": "Presents key statistics on the increasing frequency and impact of cyber attacks, including attack frequency, breach costs, and detection time.",
+42	      "image_plan": "/home/ubuntu/presentation_images/cybersecurity_threat.jpg - Visual representation of cybersecurity threats and password protection",
+43	      "slide_template_key": ""
+44	    },
+45	    {
+46	      "id": "cybersecurity_challenge_cont",
+47	      "title": "Limitations of Traditional Security",
+48	      "summary": "Highlights the limitations of traditional signature-based systems and the critical need for intelligent, adaptive security solutions that can learn and respond to emerging threats.",
+49	      "slide_template_key": "",
+50	      "image_plan": ""
+51	    },
+52	    {
+53	      "id": "project_objectives",
+54	      "title": "Project Objectives and Scope",
+55	      "summary": "Outlines the main objectives of the project including system design, model implementation, dataset evaluation, and performance goals.",
+56	      "image_plan": "",
+57	      "slide_template_key": ""
+58	    },
+59	    {
+60	      "id": "system_architecture",
+61	      "title": "System Architecture Overview",
+62	      "summary": "Presents the modular four-stage architecture from data collection to alerting, with visual diagram showing the complete workflow.",
+63	      "image_plan": "/home/ubuntu/system_architecture.png - System architecture diagram showing the four main stages",
+64	      "slide_template_key": ""
+65	    },
+66	    {
+67	      "id": "data_preprocessing",
+68	      "title": "Data Preprocessing Pipeline",
+69	      "summary": "Details the comprehensive preprocessing steps that transform raw network traffic into high-quality training data.",
+70	      "image_plan": "/home/ubuntu/data_preprocessing_pipeline.png - Data preprocessing pipeline diagram",
+71	      "slide_template_key": ""
+72	    },
+73	    {
+74	      "id": "cnn_architecture",
+75	      "title": "CNN Model Architecture",
+76	      "summary": "Explains how Convolutional Neural Networks treat network flows as 1D images to capture spatial patterns, with architecture diagram and performance metrics.",
+77	      "image_plan": "/home/ubuntu/cnn_model_architecture.png - CNN model architecture diagram",
+78	      "slide_template_key": ""
+79	    },
+80	    {
+81	      "id": "lstm_architecture",
+82	      "title": "RNN-LSTM Model Architecture",
+83	      "summary": "Describes how LSTM networks capture temporal dependencies crucial for detecting time-based attacks, with architecture diagram and performance metrics.",
+84	      "image_plan": "/home/ubuntu/rnn_lstm_model_architecture.png - RNN-LSTM model architecture diagram",
+85	      "slide_template_key": ""
+86	    },
+87	    {
+88	      "id": "hybrid_architecture",
+89	      "title": "Hybrid CNN-LSTM Model Architecture",
+90	      "summary": "Presents the novel hybrid model that synergizes spatial and temporal learning, achieving state-of-the-art performance.",
+91	      "image_plan": "/home/ubuntu/hybrid_cnn_lstm_model_architecture.png - Hybrid CNN-LSTM model architecture diagram",
+92	      "slide_template_key": ""
+93	    },
+94	    {
+95	      "id": "results_nslkdd",
+96	      "title": "Experimental Results - NSL-KDD Dataset",
+97	      "summary": "Comprehensive performance comparison of all three models on the NSL-KDD benchmark dataset with detailed metrics table.",
+98	      "image_plan": "",
+99	      "slide_template_key": ""
+100	    },
+101	    {
+102	      "id": "results_cicids",
+103	      "title": "Experimental Results - CICIDS2017 Dataset",
+104	      "summary": "Performance evaluation on the modern CICIDS2017 dataset, demonstrating exceptional 99.8% accuracy of the hybrid model.",
+105	      "image_plan": "",
+106	      "slide_template_key": ""
+107	    },
+108	    {
+109	      "id": "attack_detection",
+110	      "title": "Attack-Specific Detection Performance",
+111	      "summary": "Detailed breakdown of detection rates for specific attack types including DDoS, DoS, Brute Force, Web Attacks, and Infiltration.",
+112	      "image_plan": "/home/ubuntu/presentation_images/network_intrusion.jpg - Visual representation of network intrusion concepts",
+113	      "slide_template_key": ""
+114	    },
+115	    {
+116	      "id": "model_comparison",
+117	      "title": "Model Comparison and Analysis",
+118	      "summary": "Comparative analysis of CNN, RNN-LSTM, and Hybrid models, highlighting strengths, trade-offs, and deployment recommendations.",
+119	      "image_plan": "",
+120	      "slide_template_key": ""
+121	    },
+122	    {
+123	      "id": "traditional_comparison",
+124	      "title": "Comparison with Traditional Methods",
+125	      "summary": "Demonstrates how deep learning approaches significantly outperform traditional machine learning methods with minimal feature engineering.",
+126	      "image_plan": "",
+127	      "slide_template_key": ""
+128	    },
+129	    {
+130	      "id": "contributions",
+131	      "title": "Contributions and Impact",
+132	      "summary": "Presents the first three major contributions: novel hybrid architecture combining CNN and LSTM, state-of-the-art performance achieving 99.8% accuracy, and complete implementation with modular architecture.",
+133	      "image_plan": "",
+134	      "slide_template_key": ""
+135	    },
+136	    {
+137	      "id": "contributions_cont",
+138	      "title": "Contributions and Impact (continued)",
+139	      "summary": "Presents the remaining two contributions: comprehensive documentation including research paper and technical report, and practical impact reducing false positives by 40-50% and saving security teams hundreds of hours monthly.",
+140	      "slide_template_key": "",
+141	      "image_plan": ""
+142	    },
+143	    {
+144	      "id": "future_work",
+145	      "title": "Future Work and Extensions",
+146	      "summary": "Outlines promising research directions including encrypted traffic analysis, attention mechanisms, real-time processing, and adversarial robustness.",
+147	      "image_plan": "",
+148	      "slide_template_key": ""
+149	    },
+150	    {
+151	      "id": "conclusion",
+152	      "title": "Conclusion - Key Achievements",
+153	      "summary": "Presents the first two key takeaways: achieving state-of-the-art 99.8% accuracy on CICIDS2017 and the successful hybrid CNN-LSTM architecture that combines spatial and temporal learning, with the intrusion prevention image.",
+154	      "image_plan": "/home/ubuntu/presentation_images/intrusion_prevention.jpg - Network intrusion prevention system visual",
+155	      "slide_template_key": ""
+156	    },
+157	    {
+158	      "id": "conclusion_cont",
+159	      "title": "Conclusion - Impact and Future",
+160	      "summary": "Presents the remaining takeaways including production-ready implementation with 40-50% reduction in false positives, comprehensive documentation, and the closing statement about contributing to intelligent adaptive cybersecurity systems.",
+161	      "slide_template_key": "",
+162	      "image_plan": ""
+163	    },
+164	    {
+165	      "id": "questions",
+166	      "title": "Questions and Discussion",
+167	      "summary": "Final slide inviting questions and providing contact information.",
+168	      "image_plan": "",
+169	      "slide_template_key": ""
+170	    }
+171	  ]
+172	}
